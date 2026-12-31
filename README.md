@@ -1,4 +1,4 @@
-# Thiago Velilha — Analista de Dados
+# Thiago Velilha — Analista de Dados | Ciência de Dados | Engenharia de Dados
 
 Analista de dados em Juiz de Fora/MG, com trajetória em gestão e marketing e foco em transformar dados em decisão.
 
@@ -17,6 +17,9 @@ Analista de dados em Juiz de Fora/MG, com trajetória em gestão e marketing e f
 - SEO, WordPress e análise de performance
 
 ## Formação
+- Pós-graduado em Engenharia de Dados
+- Pós-graduado em Ciência de Dados
+- Analista de Dados
 - Tecnólogo em Marketing (2025)
 - MBA em Marketing (2026)
 - Pós-graduações em andamento: Análise de Dados e Engenharia de Dados
