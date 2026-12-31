@@ -1,4 +1,4 @@
-# Thiago da Silva Velilha — Analista de Dados
+# Thiago Velilha — Analista de Dados
 
 Analista de dados em Juiz de Fora/MG, com trajetória em gestão e marketing e foco em transformar dados em decisão.
 
